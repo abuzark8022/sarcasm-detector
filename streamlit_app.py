@@ -22,7 +22,7 @@ def clean_text(text):
 
 st.set_page_config(page_title="Sarcasm Detector", layout="centered")
 st.title("Sarcasm Detector for News Headlines")
-st.write("AIC354 Assignment 4 — tuned Logistic Regression on word + character TF-IDF features.")
+st.write("AIC354 Assignment 4 — Logistic Regression on word + character TF-IDF features.")
 
 headline = st.text_area("Enter a news headline", height=100)
 if st.button("Predict"):
